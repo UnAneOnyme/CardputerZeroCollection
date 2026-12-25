@@ -83,12 +83,25 @@ A collection of multiple repositories & links related to Cardputer Zero by M5Sta
 - [`CardputerZero/cardputer-zero-default-apps` - Default apps bundle for Cardputer Zero Shell](https://github.com/CardputerZero/cardputer-zero-default-apps)
 - [`CardputerZero/CameraApp` - Camera app for Cardputer Zero](https://github.com/CardputerZero/CameraApp)
 - [`CardputerZero/RFID` - Standalone NFC/RFID app for Cardputer Zero](https://github.com/CardputerZero/RFID)
+- [`gregweir/APRSZero` - LoRa APRS beacons and messaging (requires compatible cap; regional frequency limits)](https://github.com/gregweir/APRSZero)
+- [`gregweir/BitaxeZero` - Read-only local Bitaxe miner monitor](https://github.com/gregweir/BitaxeZero)
+- [`gregweir/CWDecoderZero` - Offline Morse encoding and decoding](https://github.com/gregweir/CWDecoderZero)
+- [`gregweir/CWTrainerZero` - Offline Morse copying practice](https://github.com/gregweir/CWTrainerZero)
+- [`gregweir/FlashcardZero` - Offline spaced-review flashcards](https://github.com/gregweir/FlashcardZero)
+- [`gregweir/HamExamCanZero` - Canadian Basic and Advanced exam practice](https://github.com/gregweir/HamExamCanZero)
+- [`gregweir/HamExamUSZero` - U.S. Technician, General and Extra exam practice](https://github.com/gregweir/HamExamUSZero)
+- [`gregweir/RadioFieldKitZero` - Antenna dimensions, Maidenhead paths and portable radio tools](https://github.com/gregweir/RadioFieldKitZero)
+- [`gregweir/SSTVPostcardZero` - Receive-only Robot 36 SSTV decoder](https://github.com/gregweir/SSTVPostcardZero)
+- [`gregweir/TaskZero` - Offline todo.txt task list and scratchpad](https://github.com/gregweir/TaskZero)
+- [`gregweir/TranscribeZero` - Offline recorder with optional LAN transcription](https://github.com/gregweir/TranscribeZero)
+- [`gregweir/TunerZero` - Offline instrument tuner](https://github.com/gregweir/TunerZero)
 
 ### *Examples* :
 - [`eggfly/CardputerZero-Examples` - App demos for Cardputer Zero](https://github.com/eggfly/CardputerZero-Examples)
 
 ### *Websites & Docs* :
 - [`CardputerZero/cardputerzero.github.io` - Cardputer Zero's online app store & Web UI](https://github.com/CardputerZero/cardputerzero.github.io)
+- [Cardputer Zero: Apps, Guides and Projects - Free setup, troubleshooting and app-development guides](https://www.tartanleaf.com/cardputer-zero/)
 
 ### *Launcher Replacements & Full OSes* :
 This special category is dedicated to repos containing software that replaces the Launcher as well as full OSes.
